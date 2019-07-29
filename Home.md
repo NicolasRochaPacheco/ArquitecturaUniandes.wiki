@@ -13,3 +13,22 @@ Bienvenido a la Wiki del curso de Arquitectura de Sistemas Digitales de la Unive
     * [Compiladores de RISC-V](Instalación-de-compiladores-de-RISC-V)
     * [Uso de los compiladores](Uso-de-los-compiladores)
     * [Ejemplos de compilación](Ejemplos-de-compilacion)
+
+* **Desarrollando para PicoRV32**
+    * [Compilando el firmware](Compilacion-firmware)
+    * [Subiendo el código](Programacion-firmware)
+
+## Proyectos
+Como parte del desarrollo del curso, se propone el siguiente proyecto:
+
+* [Desarrollo de un datapath de RISC-V](Proyecto-datapath)
+
+## Referencias
+* **RISC-V** La información relacionada con el conjunto de instrucción RISC-V fue obtenida de las siguientes fuentes que se listan a continuación. Para mayor información se puede consultar la página web de la [RISC-V Foundation](https://www.riscv.org).
+    * [Computer Organization and Design RISC-V Edition: The Hardware Software Interface](https://riscv.org/risc-v-books/)
+    * [Guía Práctica de RISC-V: El Atlas de una Arquitectura Abierta](http://www.riscvbook.com/spanish/guia-practica-de-risc-v-1.0.5.pdf)
+    * [The RISC-V Instruction Set Manual Volume I: Unprivileged ISA](https://riscv.org/specifications/)
+  
+* **PicoRV32** PicoRV32 es la implementación de RISC-V que será usada en el curso. Este núcleo fue desarrollado por Clifford Wolf en 2015 y es utilizado en un sistema en un chip (SoC) denominado PicoSoC. El repositorio del proyecto se encuentra en el siguiente [link](https://github.com/cliffordwolf/picorv32).
+
+* **DE0-NANO** La plataforma sobre la cual se desarrollan los proyectos y actividades del curso es la FPGA DE0-NANO de Intel. El datasheet de la FPGA se encuentra en el siguiente [link](https://www.ti.com/lit/ug/tidu737/tidu737.pdf).
