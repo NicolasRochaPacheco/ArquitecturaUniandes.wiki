@@ -21,7 +21,7 @@ Bienvenido a la Wiki del curso de Arquitectura de Sistemas Digitales de la Unive
 ## Proyectos
 Como parte del desarrollo del curso, se propone el siguiente proyecto:
 
-* [Datapath RV32I](Proyecto-1-Datapath-RV32I)
+* [Datapath RV32I](Datapath-RV32I)
 
 ## Referencias
 * **RISC-V** La información relacionada con el conjunto de instrucción RISC-V fue obtenida de las siguientes fuentes que se listan a continuación. Para mayor información se puede consultar la página web de la [RISC-V Foundation](https://www.riscv.org).
