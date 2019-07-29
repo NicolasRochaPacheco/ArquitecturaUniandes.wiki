@@ -1,1 +1,2 @@
-Compiladores de RISC-V
+# Instalación de Compiladores de RISC-V
+A continuación se detalla el proceso de instalación de los compiladores para RISC-V. Los compiladores consisten en la cadena de herramientas de GNU (GNU Toolchain) con arquitectura objetivo RISC-V. Con el fin de orientar la cadena de desarrollo a la implementación de PicoRV32, únicamente se va a utilizar la cadena de desarrollo para la arquitectura RV32I. No obstante, el proceso de instalación para otras arquitecturas es similar.
