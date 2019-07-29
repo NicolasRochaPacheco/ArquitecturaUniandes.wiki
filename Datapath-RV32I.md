@@ -22,13 +22,15 @@ Los entregables para este proyecto son los siguientes:
 ## Información relevante
 Algunas fuentes que pueden ser útiles para el desarrollo de este proyecto son listadas a continuación:
 
-* [Link1](Link1)
+* Capítulo 4 de [Computer Organization and Design RISC-V Edition: The Hardware Software Interface](https://riscv.org/risc-v-books/)
 
-* [Link2](Link2)
+* Capítulo 2 y Apéndice A de [Guía Práctica de RISC-V: El Atlas de una Arquitectura Abierta](http://www.riscvbook.com/spanish/guia-practica-de-risc-v-1.0.5.pdf)
+
+* Capítulo 2 de [The RISC-V Instruction Set Manual Volume I: Unprivileged ISA](https://riscv.org/specifications/)
 
 ## Referencias 
 Referencias adicionales pueden ser consultadas en las siguientes fuentes:
 
-* [Computer Organization and Design RISC-V Edition: The Hardware Software Interface](https://riscv.org/risc-v-books/)
-* [Guía Práctica de RISC-V: El Atlas de una Arquitectura Abierta](http://www.riscvbook.com/spanish/guia-practica-de-risc-v-1.0.5.pdf)
-* [The RISC-V Instruction Set Manual Volume I: Unprivileged ISA](https://riscv.org/specifications/)
+* Capítulo 1 de [RI5CY User Manual](https://www.pulp-platform.org/docs/ri5cy_user_manual.pdf)
+
+* [Berkeley Out of Order Machine (BOOM) Pipeline](https://docs.boom-core.org/en/latest/sections/intro-overview/boom-pipeline.html)
