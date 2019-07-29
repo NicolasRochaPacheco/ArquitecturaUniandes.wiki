@@ -1,7 +1,7 @@
 # Proyecto 1: Datapath RV32I
 
 ## Objetivo
-Desarrollar un datapath compatible con un subconjunto del conjunto de instrucciones RISC-V e implementarlo en la FPGA DE0-NANO de Intel.
+Desarrollar un datapath compatible con el conjunto de instrucciones RISC-V e implementarlo en la FPGA DE0-NANO de Intel.
 
 ## Especificaciones
 El datapath desarrollado debe cumplir con las siguientes especificaciones:
