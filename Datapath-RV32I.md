@@ -18,3 +18,11 @@ Los entregables para este proyecto son los siguientes:
 * Informe de diseño en el cual se evidencie el planteamiento de la microarquitectura del datapath. Dentro del informe se debe realizar la justificación de las decisiones de diseño. Adicionalmente, se debe presentar el algoritmo con el cual se van a generar los números de la secuencia de Fibonacci y su respectiva conversión a lenguaje máquina.
 
 * Implementación del datapath en el lenguaje de descripción de hardware Verilog.
+
+## Información relevante
+Algunas fuentes que pueden ser útiles para el desarrollo de este proyecto son listadas a continuación:
+* [Link1](Link1)
+* [Link2](Link2)
+
+## Referencias 
+
