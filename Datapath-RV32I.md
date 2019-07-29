@@ -1,5 +1,18 @@
 # Proyecto 1: Datapath RV32I
 
 ## Objetivo
+Desarrollar un datapath compatible con un subconjunto del conjunto de instrucciones RISC-V.
 
-## Entrgables
+## Especificaciones
+El datapath desarrollado debe cumplir con las siguientes especificaciones:
+
+* El datapath debe ser compatible con la especificación I del conjunto de instrucción RISC-V. Para ser compatible debe contar con las especificaciones de RISC-V. Los estudiantes deben revisar dichas especificaciones y son responsables de la compatibilidad de su datapath con el conjunto de instrucción.
+
+* El datapath deberá ser capaz de ejecutar un algoritmo que genere los números de la secuencia de Fibonacci. Para ello, los estudiantes estarán encargados de seleccionar qué instrucciones de la especificación I estarán soportadas por su datapath. Vale la pena mencionar que al dar soporte a más instrucciones se aumenta la complejidad del datapath.
+
+* El datapath debe contar con un proceso de diseño en el cual se evidencie un proceso de planeamiento. Los estudiantes son responsables de justificar las decisiones de diseño del datapath. Para el proceso de diseño e implementación se cuenta con cuatro semanas contadas a partir de la asignación del proyecto.
+
+## Entregables
+Los entregables para este proyecto son los siguientes:
+* Informe de diseño en el cual se evidencie el planteamiento de la microarquitectura del datapath. Dentro del informe se debe realizar la justificación de las decisiones de diseño.
+* Implementación del datapath en el lenguaje de descripción de hardware Verilog.
