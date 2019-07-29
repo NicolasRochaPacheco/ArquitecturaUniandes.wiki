@@ -1,4 +1,3 @@
-# Wiki del curso de Arquitectura
 Bienvenido a la Wiki del curso de Arquitectura de Sistemas Digitales de la Universidad de Los Andes. Dentro de esta Wiki se encuentra toda la información de instalación y uso de las herramientas que son utilizadas en el curso. Las herramientas que son utilizadas se listan a continuación:
 
 * **RISC-V**
