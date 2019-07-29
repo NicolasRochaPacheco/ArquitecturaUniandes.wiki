@@ -1,4 +1,4 @@
-# Proyecto 1: Datapath RV32I
+En esta página se presenta el enunciado del primer proyecto del curso de Arquitectura de Sistemas Digitales de la Universidad de Los Andes. Todos los detalles relacionados con el proyecto están incluidos en esta página, y esta constituye la única fuente oficial del proyecto.
 
 ## Objetivo
 Desarrollar un datapath compatible con el conjunto de instrucciones RISC-V e implementarlo en la FPGA DE0-NANO de Intel.
