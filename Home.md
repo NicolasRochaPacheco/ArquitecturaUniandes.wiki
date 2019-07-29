@@ -10,7 +10,7 @@ Bienvenido a la Wiki del curso de Arquitectura de Sistemas Digitales de la Unive
     * [PicoRV32 en la DE0-NANO](PicoRV32-DE0-NANO)
 
 * **Compiladores de RISC-V**
-    * [Instalación de los compiladores](Instalación-de-compiladores-de-RISC-V)
+    * [Instalación de los compiladores](Instalación-de-compiladores-de-RISC‐V)
     * [Uso de los compiladores](Uso-de-los-compiladores)
     * [Ejemplos de compilación](Ejemplos-de-compilacion)
 
