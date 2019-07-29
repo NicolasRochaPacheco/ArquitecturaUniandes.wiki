@@ -10,7 +10,7 @@ El datapath desarrollado debe cumplir con las siguientes especificaciones:
 
 * El datapath deberá ejecutar un algoritmo que genere los números de la secuencia de Fibonacci y ser visualizado en los LEDs de la FPGA. Para ello, los estudiantes estarán encargados de seleccionar qué instrucciones de la especificación I estarán soportadas por su datapath. Por otra parte, los estudiantes son responsables del desarrollo del algoritmo y su conversión al lenguaje máquina correspondiente.
 
-* El datapath debe contar con la evidencia de un proceso de diseño. Los estudiantes son responsables de justificar las decisiones de diseño del datapath. Para el proceso de diseño e implementación se cuenta con cuatro semanas contadas a partir de la asignación del proyecto. La matriz de evaluación será presentada una semana antes de la fecha de entrega.
+* El datapath debe ser presentado en conjunto con la evidencia de un proceso de diseño. Los estudiantes son responsables de justificar las decisiones de diseño del datapath. Para el proceso de diseño e implementación se cuenta con cuatro semanas contadas a partir de la asignación del proyecto. La matriz de evaluación será presentada una semana antes de la fecha de entrega.
 
 ## Entregables
 Los entregables para este proyecto son los siguientes:
