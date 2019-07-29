@@ -21,8 +21,14 @@ Los entregables para este proyecto son los siguientes:
 
 ## Información relevante
 Algunas fuentes que pueden ser útiles para el desarrollo de este proyecto son listadas a continuación:
+
 * [Link1](Link1)
+
 * [Link2](Link2)
 
 ## Referencias 
+Referencias adicionales pueden ser consultadas en las siguientes fuentes:
 
+    * [Computer Organization and Design RISC-V Edition: The Hardware Software Interface](https://riscv.org/risc-v-books/) &#9745;
+    * [Guía Práctica de RISC-V: El Atlas de una Arquitectura Abierta](http://www.riscvbook.com/spanish/guia-practica-de-risc-v-1.0.5.pdf) &#9745;
+    * [The RISC-V Instruction Set Manual Volume I: Unprivileged ISA](https://riscv.org/specifications/) &#9745;
