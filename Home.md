@@ -1,7 +1,7 @@
 <p align=justify>Bienvenido a la Wiki del curso de Arquitectura de Sistemas Digitales de la Universidad de Los Andes. Dentro de esta Wiki se encuentra toda la información de instalación y uso de las herramientas que son utilizadas en el curso. Las herramientas que son utilizadas se listan a continuación:</p>
 
 * **RISC-V**
-    * [¿Por qué RISC-V?](Por-que-RISC-V)
+    * [¿Por qué RISC-V?](¿Por-qué-RISC‐V%3F)
     * [Especificación I de RISC-V](RV32-I-informacion)
 
 * **PicoRV32**
