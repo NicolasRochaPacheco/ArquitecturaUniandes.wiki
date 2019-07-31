@@ -38,4 +38,4 @@
 
 ## Referencias
 Referencias adicionales se listan a continuación:
-* [Repositorio](https://github.com/riscv/riscv-gnu-toolchain) con la cadena de herramientas de GNU para RISC-V.
+* <a href="https://github.com/riscv/riscv-gnu-toolchain">Repositorio</a> con la cadena de herramientas de GNU para RISC-V. Dentro del archivo README del repositorio se indica cómo instalar el toolchain con otras arquitecturas objetivo.
