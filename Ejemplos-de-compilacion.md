@@ -30,4 +30,22 @@
     }
 ````
 
+````
+    int main()
+    {
+        int x0, x1, x2;
+
+        x0 = 0;
+        x1 = 1;
+
+        for(int i=0; i<8; i++){
+            x2 = x0 + x1;
+            x0 = x1;
+            x1 = x2;
+        }
+
+        return 0;
+    }
+````
+
 ## Referencias
