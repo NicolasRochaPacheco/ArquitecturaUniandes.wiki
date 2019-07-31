@@ -17,8 +17,44 @@
     $ mkdir source
     $ cd source
     $ touch main.c
+    $ cd ..
 ```
 
-<p align="justify">Los pasos anteriores crean una carpeta en el home del sistema operativo con el nombre <i>arqUniandes</i> dentro de la cual se crean dos carpetas adicionales: <i>source</i> y <i>build</i>. La primera carpeta estará destinada a almacenar los archivos fuentes de los programas. Por otra parte, la segunda carpeta tendrá como objetivo almacenar los archivos generados durante la compilación. De hecho, como se va a compilar el programa a dos arquitecturas distintas, la carpeta <i>build</i> tiene dos subcarpetas: <i>x86</i> y <i>RV32I</i>. Finalmente, en la carpeta <i>source</i> se crea un archivo fuente para el programa en C.</p>
+<p align="justify">Los pasos anteriores crean una carpeta en el home del sistema operativo con el nombre <i>arqUniandes</i> dentro de la cual se crean dos carpetas adicionales: <i>source</i> y <i>build</i>. La primera carpeta estará destinada a almacenar los archivos fuentes de los programas. Por otra parte, la segunda carpeta tendrá como objetivo almacenar los archivos generados durante la compilación. De hecho, como se va a compilar el programa a dos arquitecturas distintas, la carpeta <i>build</i> tiene dos subcarpetas: <i>x86</i> y <i>RV32I</i>. Finalmente, en la carpeta <i>source</i> se crea un archivo fuente para el programa en C. Para escribir el código fuente es necesario ejecutar:</p>
+
+```
+    $ gedit source/main.c
+```
+
+Con el anterior comando se abrirá un editor de texto en el cual se debe copiar y pegar el siguiente código:
+
+```
+    #include <stdio.h>
+
+    int main(){
+        printf("Hola mundo!\n");
+        return 0;
+    }
+```
+
+<p align="justify">Tras efectuar las anteriores instrucciones ya se debe disponer de un archivo con el código fuente del programa <i>"Hola mundo!</i> en lenguaje C, dentro de la carpeta <i>source</i>. Con el archivo fuente se procede a realizar la compilación para las dos arquitecturas, siendo la primera arquitectura <b>x86</b>:</p>
+
+```
+    $ gcc -o build/x86/hello source/main.c
+```
+
+<p align="justify">Con el comando anterior, se obtiene un archivo de objetos (<i>hello</i>) en la carpeta <i>build/x86</i>. Este archivo de objetos es ejecutable debido a que fue compilado para la misma arquitectura en la cual se está ejecutando el sistema operativo. Para ejecutar el programa se debe ingresar lo siguiente:</p>
+
+```
+    $ ./build/x86/hello
+```
+
+La consola debería imprimir:
+
+```
+    Hola mundo!
+```
+
+<p align="justify">Ahora se va a realizar el proceso de compilación para la arquitectura <b>RV32I</b>, es decir, para RISC-V de 32 bits, con soporte de la especificación I únicamente. El proceso es el siguiente:</p>
 
 ## Referencias
