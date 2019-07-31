@@ -105,4 +105,4 @@ Tan solo basta con revisar el archivo de texto dentro de la carpeta correspondie
 
 ## Referencias
 Referencias adicionales se listan a continuación:
-* <p align="justify">Manual de uso de GCC. El documento puede ser revisado en el siguiente <a href="https://gcc.gnu.org/onlinedocs/gcc-9.1.0/gcc.pdf">enlace</a></p>.
+* <p align="justify">Manual de uso de GCC. El documento puede ser revisado en el siguiente <a href="https://gcc.gnu.org/onlinedocs/gcc-9.1.0/gcc.pdf">enlace</a>.</p>
