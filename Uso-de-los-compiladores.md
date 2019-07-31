@@ -74,6 +74,17 @@ Tras ejecutar el comando, el equivalente en lenguaje ensamblador quedará almace
     $ nano build/x86/hello_d.txt
 ```
 
-El mismo proceso puede ser llevado a cabo para 
+El mismo proceso puede ser llevado a cabo para <i>RV32I</i>:
+
+```
+    $ touch build/RV32I/hello_d.txt
+    $ riscv32-unknown-elf-objdump -d build/RV32I/hello > build/RV32I/hello_d.txt
+```
+
+Tan solo basta con revisar el archivo de texto dentro de la carpeta correspondiente:
+
+```
+    $ nano build/RV32I/hello_d.txt
+```
 
 ## Referencias
