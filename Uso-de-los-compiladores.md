@@ -57,4 +57,23 @@ La consola debería imprimir:
 
 <p align="justify">Ahora se va a realizar el proceso de compilación para la arquitectura <b>RV32I</b>, es decir, para RISC-V de 32 bits, con soporte de la especificación I únicamente. El proceso es el siguiente:</p>
 
+```
+    $ riscv32-unknown-elf-gcc -o build/RV32I/hello source/main.c
+```
+
+<p align="justify">Al igual que en <b>x86</b>, se ha creado un archivo de objetos en la carpeta de <i>RV32I</i>. Sin embargo, al ser lenguaje máquina diferente al soportado por el sistema operativo, el programa no podrá ser ejecutado. Para revisar las diferencias entre los dos archivos de objetos se procede a extraer el lenguaje ensamblador de estos. En primer lugar se extrae el de <b>x86</b>:</p>
+
+```
+    $ touch build/x86/hello_d.txt
+    $ objdump -d build/x86/hello > build/x86/hello_d.txt
+```
+
+Tras ejecutar el comando, el equivalente en lenguaje ensamblador quedará almacenado en el archivo de texto <i><hello_d.txt</i>. Para revisar el contenido del archivo se debe ejecutar el siguiente comando:
+
+```
+    $ nano build/x86/hello_d.txt
+```
+
+El mismo proceso puede ser llevado a cabo para 
+
 ## Referencias
