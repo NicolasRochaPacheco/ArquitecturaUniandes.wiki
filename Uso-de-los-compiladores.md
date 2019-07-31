@@ -68,7 +68,7 @@ La consola debería imprimir:
     $ objdump -d build/x86/hello > build/x86/hello_d.txt
 ```
 
-Tras ejecutar el comando, el equivalente en lenguaje ensamblador quedará almacenado en el archivo de texto <i>hello_d.txt</i>. Para revisar el contenido del archivo se debe ejecutar el siguiente comando:
+<p align="justify">Tras ejecutar el comando, el equivalente en lenguaje ensamblador quedará almacenado en el archivo de texto <i>hello_d.txt</i>. Para revisar el contenido del archivo se debe ejecutar el siguiente comando:</p>
 
 ```
     $ nano build/x86/hello_d.txt
