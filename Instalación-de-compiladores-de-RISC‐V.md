@@ -4,7 +4,7 @@
 
 <p align=justify>Para instalar los compiladores es necesario un computador con alguna distribución de Linux (preferiblemente Ubuntu 16.04) y al menos 10GB de espacio libre en el disco duro. Si el computador se va a usar en conjunto con Windows, la mejor opción es instalar Ubuntu 16.04 en una partición del disco duro.</p>
 
-## Instalación
+## Procedimiento
 
 <p align=justify>En primer lugar, se van a instalar los prerrequisitos de las herramientas. Para instalar los prerrequisitos, se debe ejecutar la siguiente línea en la consola: </p>
 
