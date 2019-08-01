@@ -143,6 +143,8 @@
        10204:	00008067          	jalr	zero,0(ra) # 10188 <frame_dummy+0x20>
 ```
 
+<p align="justify">Del fragmento de código anterior es importante resaltar tres condiciones: el uso de direcciones absolutas en los saltos, el incremento de las direcciones de las instrucciones en cuatro unidades, y la traducción del lenguaje ensamblador al lenguaje máquina.</p>
+
 ## Referencias
 Referencias adicionales se listan a continuación:
 * <p align="justify"><a href="https://github.com/riscv/riscv-opcodes/blob/master/opcodes">Archivo</a> en el cual se indica cómo traducir instrucciones de ensamblador de RISC-V a lenguaje máquina.</p>
