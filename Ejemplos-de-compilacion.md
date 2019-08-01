@@ -143,7 +143,7 @@
        10204:	00008067          	jalr	zero,0(ra) # 10188 <frame_dummy+0x20>
 ```
 
-<p align="justify">Del fragmento de código anterior es importante resaltar tres condiciones: el uso de direcciones absolutas en los saltos, el incremento de las direcciones de las instrucciones en cuatro unidades, y la traducción del lenguaje ensamblador al lenguaje máquina.</p>
+<p align="justify">Del fragmento de código anterior es importante resaltar tres condiciones: el uso de direcciones absolutas en los saltos, el incremento de las direcciones de las instrucciones en cuatro unidades, y la traducción del lenguaje ensamblador al lenguaje máquina. En primer lugar, vale la pena notar como las etiquetas <i></i> y <i></i> fueron reemplazadas por las direcciones de las instrucciones de entrada de los saltos. En segundo lugar, cabe resaltar como las direcciones de las instrucciones aumentan para apuntar a conjuntos de cuatro bytes. Esta es una característica de RISC-V en la que todas las instrucciones utilizan 32 bits. Finalmente, dentro del formato de código que se obtuvo, se relaciona el lenguaje máquina con cada instrucción de ensamblador.</p>
 
 ## Referencias
 Referencias adicionales se listan a continuación:
