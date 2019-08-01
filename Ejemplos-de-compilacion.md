@@ -66,44 +66,44 @@
 <p align="justify">En primer lugar, se va a generar el lenguaje en código ensamblador del programa. El lenguaje ensamblador del programa que genera la secuencia de Fibonacci es adjuntado a continuación:</p>
 
 ```
-	    .file	"main.c"
-     	    .text
- 	    .align	2
-	    .globl	main
-	    .type	main, @function
+        .file	"main.c"
+        .option nopic
+        .text
+        .align	2
+        .globl	main
+        .type	main, @function
     main:
-	    add	sp,sp,-32
-   	    sw	s0,28(sp)
-	    add	s0,sp,32
-	    sw	zero,-20(s0)
-	    li	a5,1
-	    sw	a5,-24(s0)
-	    sw	zero,-28(s0)
-	    j	.L2
+        addi	sp,sp,-32
+        sw	s0,28(sp)
+        addi	s0,sp,32
+        sw	zero,-20(s0)
+        li	a5,1
+        sw	a5,-24(s0)
+        sw	zero,-28(s0)
+        j	.L2
     .L3:
-	    lw	a4,-20(s0)
-	    lw	a5,-24(s0)
-	    add	a5,a4,a5
-	    sw	a5,-32(s0)
-	    lw	a5,-24(s0)
-	    sw	a5,-20(s0)
-	    lw	a5,-32(s0)
-	    sw	a5,-24(s0)
-	    lw	a5,-28(s0)
-	    add	a5,a5,1
-	    sw	a5,-28(s0)
-     .L2:
-	    lw	a4,-28(s0)
-	    li	a5,7
-	    ble	a4,a5,.L3
-	    li	a5,0
-	    mv	a0,a5
-	    lw	s0,28(sp)
-	    add	sp,sp,32
-	    jr	ra
-	    .size	main, .-main
-	    .ident	"GCC: (GNU) 5.2.0"
-
+        lw	a4,-20(s0)
+        lw	a5,-24(s0)
+        add	a5,a4,a5
+        sw	a5,-32(s0)
+        lw	a5,-24(s0)
+        sw	a5,-20(s0)
+        lw	a5,-32(s0)
+        sw	a5,-24(s0)
+        lw	a5,-28(s0)
+        addi	a5,a5,1
+        sw	a5,-28(s0)
+    .L2:
+        lw	a4,-28(s0)
+        li	a5,7
+        ble	a4,a5,.L3
+        li	a5,0
+        mv	a0,a5
+        lw	s0,28(sp)
+        addi	sp,sp,32
+        jr	ra
+        .size	main, .-main
+        .ident	"GCC: (GNU) 8.2.0"
 ```
 <p align="justify">Una de las instrucciones que llaman la atención después de analizar el código ensamblador obtenido del compilador corresponde a la instrucción <i>mv</i>. La instrucción <i>mv</i> no corresponde directamente a una de las instrucciones de RISC-V, sino que es una pseudoinstrucción. Con el fin de obtener el código ensamblador en instrucciones puras de RISC-V es necesario obtener el ensamblador del archivo de objetos:</p>
 
@@ -144,3 +144,5 @@
 ```
 
 ## Referencias
+Referencias adicionales se listan a continuación:
+* <p align="justify"><a href="https://github.com/riscv/riscv-opcodes/blob/master/opcodes">Archivo</a> en el cual se indica cómo traducir instrucciones de ensamblador de RISC-V a lenguaje máquina.</p>
