@@ -90,18 +90,18 @@ Tan solo basta con revisar el archivo de texto dentro de la carpeta correspondie
 <p align="justify">El anterior procedimiento permite revisar el lenguaje ensamblador de todo el programa ya compilado. En otras palabras, el código ensamblador que se obtuvo no corresponde al programa únicamente, sino que incluye las librerías que son utilizadas. Si se busca obtener el código ensamblador únicamente del programa se debe realizar el siguiente procedimiento. Para <b>x86</b> es:</p>
 
 ```
-    $ touch build/x86/main.asm
-    $ gcc -S build/x86/main.asm source/main.c
+    $ touch build/x86/main.s
+    $ gcc -S -o build/x86/main.s source/main.c
 ```
 
-<p align="justify">Dentro del archivo <i>main.asm</i> se podrá revisar el código ensamblador únicamente del programa. De igual modo, se puede generar el código ensamblador de <i>RV32I</i>:</p>
+<p align="justify">Dentro del archivo <i>main.s</i> se podrá revisar el código ensamblador únicamente del programa. De igual modo, se puede generar el código ensamblador de <i>RV32I</i>:</p>
 
 ```
-    $ touch build/RV32I/main.asm
-    $ riscv32-unknown-elf-gcc -S build/RV32I/main.asm source/main.c
+    $ touch build/RV32I/main.s
+    $ riscv32-unknown-elf-gcc -S -o build/RV32I/main.s source/main.c
 ```
 
-<p align="justify">El archivo <i>main.asm</i> tendrá el código en ensamblador equivalente al <i>"Hola mundo!</i> escrito en lenguaje C.</p>
+<p align="justify">El archivo <i>main.s</i> tendrá el código en ensamblador equivalente al <i>"Hola mundo!</i> escrito en lenguaje C.</p>
 
 ## Referencias
 Referencias adicionales se listan a continuación:
