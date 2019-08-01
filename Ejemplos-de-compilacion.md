@@ -105,5 +105,42 @@
 	    .ident	"GCC: (GNU) 5.2.0"
 
 ```
+<p align="justify">Una de las instrucciones que llaman la atención después de analizar el código ensamblador obtenido del compilador corresponde a la instrucción <i>mv</i>. La instrucción <i>mv</i> no corresponde directamente a una de las instrucciones de RISC-V, sino que es una pseudoinstrucción. Con el fin de obtener el código ensamblador en instrucciones puras de RISC-V es necesario obtener el ensamblador del archivo de objetos:</p>
+
+```
+    $ riscv32-unknown-elf-objdump -d -M no-aliases build/RV32I/hello
+```
+<p align="justify">En el comando de consola anterior se incluye la opción <i>-M no-aliases</i>, la cual convierte las pseudoinstrucciones en instrucciones. Si se analiza la salida de este comando, que puede ser direccionado a un archivo de texto, se puede revisar la etiqueta <i><main></i>. La etiqueta <i>main</i> corresponde a las instrucciones del programa que genera la secuencia de Fibonacci:</p>
+
+```
+    0001019c <main>:
+       1019c:	fe010113          	addi	sp,sp,-32
+       101a0:	00812e23          	sw	s0,28(sp)
+       101a4:	02010413          	addi	s0,sp,32
+       101a8:	fe042623          	sw	zero,-20(s0)
+       101ac:	00100793          	addi	a5,zero,1
+       101b0:	fef42423          	sw	a5,-24(s0)
+       101b4:	fe042223          	sw	zero,-28(s0)
+       101b8:	0300006f          	jal	zero,101e8 <main+0x4c>
+       101bc:	fec42703          	lw	a4,-20(s0)
+       101c0:	fe842783          	lw	a5,-24(s0)
+       101c4:	00f707b3          	add	a5,a4,a5
+       101c8:	fef42023          	sw	a5,-32(s0)
+       101cc:	fe842783          	lw	a5,-24(s0)
+       101d0:	fef42623          	sw	a5,-20(s0)
+       101d4:	fe042783          	lw	a5,-32(s0)
+       101d8:	fef42423          	sw	a5,-24(s0)
+       101dc:	fe442783          	lw	a5,-28(s0)
+       101e0:	00178793          	addi	a5,a5,1
+       101e4:	fef42223          	sw	a5,-28(s0)
+       101e8:	fe442703          	lw	a4,-28(s0)
+       101ec:	00700793          	addi	a5,zero,7
+       101f0:	fce7d6e3          	bge	a5,a4,101bc <main+0x20>
+       101f4:	00000793          	addi	a5,zero,0
+       101f8:	00078513          	addi	a0,a5,0
+       101fc:	01c12403          	lw	s0,28(sp)
+       10200:	02010113          	addi	sp,sp,32
+       10204:	00008067          	jalr	zero,0(ra) # 10188 <frame_dummy+0x20>
+```
 
 ## Referencias
