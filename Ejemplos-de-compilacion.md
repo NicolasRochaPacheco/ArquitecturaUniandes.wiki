@@ -4,7 +4,7 @@
 <p align="justify">Para el desarrollo de este tutorial, se espera que el usuario haya realizado el proceso de <a href="">instalación</a> de los compiladores de RISC-V. Por otra parte, se espera que el usuario haya tenido experiencia en el uso de los <a href="">compiladores de GNU</a> debido a que a lo largo del tutorial se van a obviar los comandos de consola dedicados a compilar u obtener lenguaje ensamblador. Finalmente, se espera que el usuario conozca cómo utilizar la consola de una distribución de Linux.</p>
 
 ## Procedimiento
-En primer lugar, para este tutorial se va a usar el siguiente programa, en el cual se generan los diez primeros números de la secuencia de Fibonacci. La versión que se indica a continuación permite que al ser compilada se impriman dichos números en la consola:
+<p align="justify">En primer lugar, para este tutorial se va a usar el siguiente programa, en el cual se generan los diez primeros números de la secuencia de Fibonacci. La versión que se indica a continuación permite que al ser compilada se impriman dichos números en la consola:</p>
 
 ````
     #include <stdio.h>
@@ -30,7 +30,7 @@ En primer lugar, para este tutorial se va a usar el siguiente programa, en el cu
         return 0;
     }
 ````
-Cuando se compila el programa indicado anteriormente, se obtiene la siguiente salida en la consola:
+<p align="justify">Cuando se compila el programa indicado anteriormente, se obtiene la siguiente salida en la consola:</p>
 
 ```
     0 
@@ -44,9 +44,9 @@ Cuando se compila el programa indicado anteriormente, se obtiene la siguiente sa
     21 
     34 
 ```
-Sin embargo, debido a que para imprimir en consola se requiere enlazar una librería de C (stdio), el algoritmo será utilizado sin ninguna clase de impresión. A continuación se presenta el programa que se va a trabajar:
+<p align="justify">Sin embargo, debido a que para imprimir en consola se requiere enlazar una librería de C (stdio), el algoritmo será utilizado sin ninguna clase de impresión. A continuación se presenta el programa que se va a trabajar:</p>
 
-````
+```
     int main()
     {
         int x0, x1, x2;
@@ -62,8 +62,9 @@ Sin embargo, debido a que para imprimir en consola se requiere enlazar una libre
 
         return 0;
     }
-````
-En primer lugar, se va a generar el lenguaje en código ensamblador del programa. El lenguaje ensamblador del programa que genera la secuencia de Fibonacci es adjuntado a continuación:
+```
+<p align="justify">En primer lugar, se va a generar el lenguaje en código ensamblador del programa. El lenguaje ensamblador del programa que genera la secuencia de Fibonacci es adjuntado a continuación:</p>
+
 ```
 	    .file	"main.c"
      	    .text
